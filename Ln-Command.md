@@ -33,9 +33,14 @@ Linux OS recognizes the data part of this special file as a reference to another
 To create a soft link, do the following (ln command with -s option):
 
 $ ln -s /full/path/of/original/file /full/path/of/soft/link/file
+
+
 Hard Link
+
 With Hard Link, more than one file name reference the same inode number. Once you create a directory, you would see the hidden directories “.” and “..” . In this, “.” directory is hard linked to the current directory and the “..” is hard linked to the parent directory.
 
+for more information about the hard link visit the link:
+http://www.linfo.org/hard_link.html
 
  
 When you use link files, it helps us to reduce the disk space by having single copy of the original file and ease the administration tasks as the modification in original file reflects in other places.
@@ -43,9 +48,11 @@ When you use link files, it helps us to reduce the disk space by having single c
 To create a hard link, do the following (ln command with no option):
 
 $ ln /full/path/of/original/file /full/path/of/hard/link/file
+
 2. Create Symbolic Link for File or Directory
 
 Create a symbolic link for a File
+
 The following examples creates a symbolic link library.so under /home/chris/lib, based on the library.so located under /home/chris/src/ directory.
 
 $ cd /home/chris/lib 
