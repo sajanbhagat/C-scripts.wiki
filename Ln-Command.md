@@ -2,13 +2,20 @@ There are two types of links available in Linux — Soft Link and Hard Link.
 
 Linux ln command is used to create either soft or hard links.
 
+
 This article explains how to create soft link, how to create hard link, and various link tips and tricks with 10 practical examples.
 
 $ ls -l
+
 total 4
+
 lrwxrwxrwx 1 chris chris 10 2010-09-17 23:40 file1 -> sample.txt
+
 -rw-r--r-- 1 chris chris 22 2010-09-17 23:36 sample.txt
-The 1st character in each and every line of the ls command output indicates one of the following file types. If the 1st character is l (lower case L), then it is a link file.
+
+The 1st character in each and every line of the ls command output indicates one of the following file types.
+
+if the 1st character is l (lower case L), then it is a link file.
 
 – regular file
 l link file
@@ -16,9 +23,11 @@ d directory
 p pipe
 c character special device
 b block special device
+
 1. What is Soft Link and Hard Link?
 
 Soft Link
+
 Linux OS recognizes the data part of this special file as a reference to another file path. The data in the original file can be accessed through the special file, which is called as Soft Link.
 
 To create a soft link, do the following (ln command with -s option):
