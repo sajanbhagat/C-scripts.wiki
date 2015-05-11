@@ -1,3 +1,5 @@
+// creating an entry for the market 
+
 db.gCircle.insert({
 
     "_id" : "vypar-kendra-palam-vihar",
